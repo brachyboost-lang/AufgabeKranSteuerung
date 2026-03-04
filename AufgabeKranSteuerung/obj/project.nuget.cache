@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7FylNcpDhDc=",
+  "success": true,
+  "projectFilePath": "G:\\C# Projects\\Hafenkran-Automatisierung\\AufgabeKranSteuerung\\AufgabeKranSteuerung.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alexa\\.nuget\\packages\\restsharp\\113.1.0\\restsharp.113.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
